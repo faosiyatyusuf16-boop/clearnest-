@@ -42,3 +42,101 @@ header {
   gap: 24px;
 }
 
+.text-wrap h6 {
+  font-weight: var(--font-weight-semibold);
+  font-size: var(--font-size-h5);
+  line-height: 28px;
+  text-align: center;
+  color: #4d9e22;
+}
+
+.text-wrap h2 {
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-h2);
+  line-height: 38px;
+  letter-spacing: -1px;
+  text-align: center;
+}
+
+.text-wrap h6 + h6 {
+  font-weight: var(--font-weight-regular);
+  font-size: var(--font-size-h6);
+  line-height: 28px;
+  text-align: center;
+}
+
+.card-container .card1 {
+  padding-top: 32px;
+  padding-right: 16px;
+  padding-bottom: 32px;
+  padding-left: 16px;
+  gap: 42px;
+  display: flex;
+  flex-direction: column;
+  border-radius: 16px;
+  background-color: var(--color-neutral-white);
+}
+
+.card1 .cont {
+  position: relative;
+}
+
+.card1 .cont img {
+  border-radius: 50%;
+  width: 317px;
+  height: 317px;
+}
+
+.card1 .o1-step {
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: flex;
+  flex-direction: column;
+  border-radius: 50%;
+  width: 42px;
+  height: 42px;
+  background-color: #63ac32;
+  align-items: center;
+  justify-content: center;
+}
+
+.o1-step h6 {
+  font-weight: var(--font-weight-semibold);
+  font-size: var(--font-text-secondary);
+  line-height: var(--line-height-body-18-regular);
+  text-align: center;
+  color: var(--color-neutral-white);
+}
+
+.card1 .text-wrap {
+  padding-right: 16px;
+  padding-left: 16px;
+  gap: 12px;
+  display: flex;
+  flex-direction: column;
+  background-color: #fefdfd;
+}
+
+.card1 .text-wrap h4 {
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-h4);
+  line-height: 26px;
+  text-align: center;
+}
+
+.card1 .text-wrap h5 {
+  font-weight: var(--font-weight-regular);
+  font-size: var(--font-size-h6);
+  line-height: var(--line-height-body-16-regular);
+  text-align: center;
+}
+
+#testimonial {
+  padding-block: 48px;
+  padding-inline: 16px;
+  gap: 8px;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--color-neutral-white);
+}
