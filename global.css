@@ -2,6 +2,7 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+  font-family: var(--font-poppins);
 }
 
 :root {
@@ -79,4 +80,8 @@ header {
   display: flex;
   gap: 8px;
   align-items: center;
+}
+
+.logo span {
+  color: var(--color-neutral-white);
 }
