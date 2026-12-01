@@ -256,3 +256,420 @@ header {
   display: flex;
   gap: 28px;
 }
+:root {
+  --green-primary: #63a332;
+  --green-dark: #103224;
+  --green-bg-tint: #eef5eb;
+  --yellow-badge: #ead436;
+  --text-dark: #1f2924;
+  --text-muted: #626d67;
+  --white: #ffffff;
+  --radius-lg: 16px;
+  --radius-md: 12px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  color: var(--text-dark);
+  background-color: #f9fbf9;
+  line-height: 1.5;
+}
+
+.container {
+  max-width: 480px; /* Mobile-first width matching your Figma frame */
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* ================= SHARED HEADERS & BUTTONS ================= */
+.section-header {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.eyebrow {
+  display: block;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: var(--green-primary);
+  text-transform: uppercase;
+  margin-bottom: 6px;
+}
+
+.section-header h2 {
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.25;
+  color: var(--text-dark);
+}
+
+.section-header .subtitle {
+  font-size: 13px;
+  color: var(--text-muted);
+  margin-top: 8px;
+}
+
+.badge {
+  display: inline-block;
+  background-color: var(--yellow-badge);
+  color: var(--text-dark);
+  font-size: 12px;
+  font-weight: 600;
+  padding: 4px 12px;
+  border-radius: 20px;
+}
+
+.badge.small {
+  font-size: 11px;
+  padding: 3px 10px;
+  margin-bottom: 8px;
+}
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background-color: var(--green-primary);
+  color: var(--white);
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 12px 24px;
+  border-radius: 999px;
+  transition: opacity 0.2s ease;
+}
+
+.btn-primary:hover {
+  opacity: 0.9;
+}
+
+.btn-primary.full-width {
+  width: 100%;
+}
+
+.center-btn {
+  text-align: center;
+  margin-top: 24px;
+}
+
+/* ================= BLOG SECTION & IMAGE CSS ================= */
+.blog-section {
+  padding: 48px 0;
+  background: linear-gradient(180deg, var(--green-bg-tint) 0%, var(--white) 35%);
+}
+
+/* Featured Card with Overlapping Text Box */
+.featured-card {
+  margin-bottom: 28px;
+}
+
+.featured-img-wrapper {
+  width: 100%;
+  height: 280px;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+
+.featured-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Prevents distortion */
+  object-position: center top;
+  display: block;
+}
+
+.featured-content {
+  position: relative;
+  background-color: var(--white);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+  margin: -75px 12px 0 12px; /* Pulls card up over the bottom of the image */
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+}
+
+.featured-content .badge {
+  position: absolute;
+  top: -14px;
+  left: 20px;
+}
+
+.featured-content h3 {
+  font-size: 17px;
+  font-weight: 700;
+  margin-top: 6px;
+  margin-bottom: 10px;
+  line-height: 1.35;
+}
+
+.featured-content p {
+  font-size: 13px;
+  color: var(--text-muted);
+  margin-bottom: 14px;
+}
+
+.read-more {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-dark);
+  text-decoration: none;
+}
+
+/* Standard Blog Items */
+.blog-list {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.blog-thumb-wrapper {
+  width: 100%;
+  height: 190px;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  margin-bottom: 12px;
+}
+
+.blog-thumb {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+/* .blog-item:hover .blog-thumb {
+  transform: scale(1.03); /* Subtle zoom on hover
+} */
+
+.blog-item h4 {
+  font-size: 15px;
+  font-weight: 700;
+  margin-bottom: 6px;
+  line-height: 1.35;
+}
+
+.blog-date {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+/* ================= FAQ SECTION & IMAGE CSS ================= */
+.faq-section {
+  padding: 48px 0;
+  background: linear-gradient(180deg, var(--green-bg-tint) 0%, #f5f7f5 100%);
+}
+
+.faq-img-wrapper {
+  width: 100%;
+  margin-bottom: 24px;
+  text-align: center;
+}
+
+.faq-img {
+  width: 100%;
+  max-height: 220px;
+  object-fit: contain; /* Keeps the full cleaning basket & plant visible without cropping */
+  display: block;
+  margin: 0 auto;
+}
+
+.faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.faq-item {
+  background-color: var(--white);
+  border-radius: var(--radius-md);
+  padding: 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+}
+
+.faq-item summary {
+  list-style: none;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-item summary::after {
+  content: "+";
+  font-size: 18px;
+  font-weight: 400;
+  color: var(--text-muted);
+}
+
+.faq-item[open] summary::after {
+  content: "−";
+}
+
+.faq-item p {
+  font-size: 13px;
+  color: var(--text-muted);
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid #eef0ef;
+}
+
+/* Still Have a Question CTA Box */
+.faq-cta-box {
+  background-color: var(--white);
+  border-radius: var(--radius-lg);
+  padding: 18px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.04);
+}
+
+.faq-cta-top {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.question-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  background-color: var(--green-bg-tint);
+  color: var(--green-primary);
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.faq-cta-top strong {
+  display: block;
+  font-size: 14px;
+}
+
+.faq-cta-top p {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+/* ================= FOOTER SECTION ================= */
+.site-footer {
+  background-color: var(--green-dark);
+  color: var(--white);
+  padding: 40px 0 24px 0;
+  font-size: 13px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.logo-icon {
+  background-color: var(--white);
+  color: var(--green-dark);
+  width: 24px;
+  height: 24px;
+  border-radius: 6px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.footer-brand p {
+  color: #b8c7bf;
+  margin-bottom: 16px;
+  font-size: 12px;
+}
+
+.social-links {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 28px;
+}
+
+.social-links a {
+  width: 28px;
+  height: 28px;
+  background-color: var(--white);
+  color: var(--green-dark);
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 12px;
+}
+
+.footer-links,
+.footer-contact,
+.footer-legal {
+  margin-bottom: 24px;
+}
+
+.site-footer h4 {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.site-footer ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.site-footer a {
+  color: #b8c7bf;
+  text-decoration: none;
+  font-size: 12px;
+}
+
+.site-footer a:hover {
+  color: var(--white);
+}
+
+.footer-contact li {
+  color: #b8c7bf;
+  font-size: 12px;
+}
+
+.footer-legal {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  padding-top: 16px;
+  text-align: center;
+  color: #8fa399;
+  font-size: 11px;
+}
