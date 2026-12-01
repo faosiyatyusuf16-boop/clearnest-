@@ -6,7 +6,7 @@
   overflow: hidden;
   position: relative;
 }
-.service-container .star{
+service-container .star{
 font-family: var(--font-inter);
 font-weight: var(--font-weight-regular);
 position: absolute;
