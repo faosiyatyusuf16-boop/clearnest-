@@ -34,6 +34,11 @@ img {
   font-size: 14px;
   line-height: var(--line-height-body-14-regular);
   color: var(--color-primary);
+<<<<<<< HEAD
+=======
+  text-wrap: nowrap;
+  white-space: nowrap;
+>>>>>>> f9c3d6f6cd4f639e3e84dac5b0d4282ce97b8880
 }
 
 .service-bottom {
