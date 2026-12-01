@@ -10,9 +10,175 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="./global.css" />
+    <link rel="stylesheet" href="/style.css" />
     <title>contact | ClearNest</title>
   </head>
   <body>
-    <h1>contact Page</h1>
+    <section id="hero">
+      <!-- header -->
+      <header>
+        <div class="header-container">
+          <div class="logo">
+            <img src="/public/icons/home/logo.png" alt="clearnest logo" />
+            <span class="body-18-semibold">ClearNest</span>
+          </div>
+          <div class="menu-icon">
+            <img src="/public/icons/home/menu.png" alt="menu icon" />
+          </div>
+        </div>
+      </header>
+      <!-- hero main container -->
+      <div class="hero-container"></div>
+
+      <section align="center">
+        <br /><br /><br /><br />
+
+        <h1>
+          Let's Make Your<br />
+          Space Shine
+        </h1>
+
+        <br />
+
+        <p>
+          Have questions or need a cleaning<br />
+          service? We're here to help.
+        </p>
+
+        <br /><br /><br />
+      </section>
+      <br /><br />
+      <h1>Contact Information</h1>
+
+      <p>
+        Get in touch with us today! Our friendly team is ready to answer your
+        questions and schedule your cleaning service.
+      </p>
+
+      <form class="inputs">
+        <label for="fullname">Full Name</label>
+        <input
+          type="text"
+          id="fullname"
+          name="fullname"
+          placeholder="John Doe"
+        />
+
+        <label for="email">Email Address</label>
+        <input
+          type="email"
+          id="email"
+          name="email"
+          placeholder="johndoe@gmail.com"
+        />
+
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone" name="phone" placeholder="123 456-7894" />
+
+        <label for="date">Select Date</label>
+        <input type="date" id="date" name="date" />
+
+        <label for="service">Service Type</label>
+        <select id="service" name="service">
+          <option value="" disabled selected>Select a Service</option>
+          <option value="residential-cleaning">Residential Cleaning</option>
+          <option value="deep-cleaning">Deep Cleaning</option>
+          <option value="office-cleaning">Office Cleaning</option>
+          <option value="move-in-cleaning">Move-in Cleaning</option>
+          <option value="move-out-cleaning">Move-out Cleaning</option>
+        </select>
+
+        <label for="location">Location</label>
+        <select id="location" name="location">
+          <option value="" disabled selected>Your City</option>
+          <option value="lagos">Lagos</option>
+          <option value="abuja">Abuja</option>
+          <option value="ibadan">Ibadan</option>
+          <option value="port-harcourt">Port Harcourt</option>
+          <option value="other">Other</option>
+        </select>
+
+        <label for="message">Message</label>
+        <textarea
+          id="message"
+          name="message"
+          placeholder="Tell us more about your cleaning needs...."
+        ></textarea>
+      </form>
+
+      <button type="submit">
+    Book My Cleaning &rarr;
+</button>
+
+<div class="contact-container">
+
+    <div class="contact-item">
+        <div class="icon-box">
+            <img src="/public/icons/blog/Container.png" alt="">
+        </div>
+        <div class="contact-info">
+            <h2>Phone</h2>
+            <p>+1 (555) 987-6543</p>
+        </div>
+    </div>
+
+    <div class="contact-item">
+        <div class="icon-box">
+           <img src="/public/icons/blog/Container (1).png" alt="">
+        </div>
+        <div class="contact-info">
+            <h2>Email</h2>
+            <p>hello@clearnest.com</p>
+        </div>
+    </div>
+
+    <div class="contact-item">
+        <div class="icon-box">
+            <img src="/public/icons/blog/Container (2).png" alt="">
+        </div>
+        <div class="contact-info">
+            <h2>Location</h2>
+            <p>San Francisco, California</p>
+        </div>
+    </div>
+
+    <div class="contact-item">
+        <div class="icon-box">
+           <img src="/public/icons/blog/Container (3).png" alt="">
+        </div>
+        <div class="contact-info">
+            <h2>Working Hours</h2>
+            <p>Mon - Sat: 8:00 AM - 6:00 PM</p>
+            <p>Sunday: 10:00 AM - 4:00 PM</p>
+        </div>
+
+        <div class="map">
+          <img src="/public/icons/blog/image 37.png" alt="map" />
+        </div>
+    </div>
+
+
+</div>
+    </section>
+
+    <section>
+    <h2>Need a Spotless Home Without the Stress!</h2>
+
+    <p>
+        We understand how painful a toothache can be.
+        Don't hesitate to contact us by phone or book
+        your appointment online.
+    </p>
+
+    <a href="tel:+123827328">
+        ☎ +123 827 328
+    </a>
+
+    <a href="#booking">
+        Book a Cleaning
+    </a>
+
+    <img src="/public/icons/blog/image 31.png" alt="Cleaning supplies">
+</section>
   </body>
 </html>
