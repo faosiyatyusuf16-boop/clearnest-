@@ -629,7 +629,7 @@
   .testimonial-containers {
     display: grid;
     grid-template-columns: repeat(3, auto);
-    grid-template-rows: repeat(3, 364px);
+    grid-template-rows: repeat(2, 364px);
     gap: 24px;
   }
 
