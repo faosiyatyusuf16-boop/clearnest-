@@ -1,19 +1,4 @@
-header {
-  padding: 20px 32px;
-  background-color: var(--color-primary);
-}
-
-.header-container {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-}
-
-.header-container .logo {
-  display: flex;
-  gap: 8px;
-  align-items: center;
-}
+@import url(./global.css);
 
 #our-cleaning-process {
   display: flex;
@@ -58,11 +43,12 @@ header {
   text-align: center;
 }
 
-.text-wrap h6 + h6 {
+.text-wrap h5 {
   font-weight: var(--font-weight-regular);
-  font-size: var(--font-size-h6);
-  line-height: 28px;
+  font-size: var(--font-size-h5);
+  line-height: var(--line-height-body-18-semibold);
   text-align: center;
+  color: var(--color-body-text);
 }
 
 .card-container .card {
@@ -324,8 +310,7 @@ header {
 }
 
 #booking-contact-services .feature-list-container {
-  display: flex;
-  flex-direction: column;
+  display: grid;
   padding: 24px 12px;
   border-radius: 16px;
   gap: 40px;
@@ -477,6 +462,7 @@ header {
   line-height: var(--line-height-body-16-regular);
   color: var(--color-headline-text);
 }
+
 .message-container input {
   height: 108px;
   padding-top: 12px;
@@ -523,20 +509,21 @@ header {
   height: 24px;
 }
 
-.list .text-wrap {
+.feature-list-container .list .text-wrap {
   display: flex;
   flex-direction: column;
   gap: 4px;
+  align-items: start;
 }
 
-.list .text-wrap h5 {
+.feature-list-container .list .text-wrap h5 {
   font-weight: var(--font-weight-medium);
   font-size: var(--font-size-h6);
   line-height: var(--line-height-body-16-regular);
   color: var(--color-headline-text);
 }
 
-.list .text-wrap p {
+.feature-list-container .list .text-wrap p {
   font-size: 14px;
   font-weight: var(--font-weight-regular);
   line-height: var(--line-height-body-14-regular);
