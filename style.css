@@ -1,10 +1,5 @@
 @import url(./global.css);
 
-<<<<<<< HEAD
-/* .header-container span{
-    
-} */
-=======
 #our-cleaning-process {
   display: flex;
   flex-direction: column;
@@ -249,7 +244,6 @@
   flex-direction: column;
   gap: 28px;
 }
-<<<<<<< HEAD
 
 .quote-container .qoute-text {
   display: flex;
@@ -535,6 +529,3 @@
   line-height: var(--line-height-body-14-regular);
   color: var(--color-body-text);
 }
-=======
->>>>>>> a779ad046af69f74cea01d978880e40df8be3cbb
->>>>>>> 96866c6f5fa5e98a616227dc9f45d7a67a0a7196
