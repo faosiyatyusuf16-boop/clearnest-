@@ -1,4 +1,39 @@
 @import url("global.css");
+.service-container {
+  background: linear-gradient(173.63deg, #1c392e 4.54%, #526800 94.57%);
+  gap: 20px;
+  align-items: center;
+  overflow: hidden;
+  position: relative;
+}
+service-container .star{
+font-family: var(--font-inter);
+font-weight: var(--font-weight-regular);
+position: absolute;
+font-size: 599px;
+bottom:-420px;
+right: -150px;
+/* z-index: -1; */
+color: var(--color-neutral-white);
+
+}
+h1 {
+  color: var(--color-neutral-white);
+  font-weight: var(--font-weight-semibold);
+  font-size: var(--font-size-h1);
+  line-height: var(--line-height-md);
+  text-align: center;
+}
+p {
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-h5);
+  line-height: var(--line-height-body-18-regular);
+  color: var(--color-neutral-white);
+  text-align: center;
+  z-index: 4;
+}
+
+
 img {
   width: 100%;
   height: auto;
