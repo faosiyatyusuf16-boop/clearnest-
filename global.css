@@ -34,10 +34,10 @@
   --line-height-md: 42px;
   --line-height-body-18-regular: 30px;
   --line-height-body-18-semibold: 28px;
+  --line-height-body-16-medium: 26px;
   --line-height-body-16-regular: 24px;
   --line-height-body-14-regular: 20px;
   --line-height-body-12-regular: 18px;
-  --line-height-body-16-medium: 24px;
 }
 
 body {
@@ -49,6 +49,11 @@ img {
   height: auto;
   display: block;
   object-fit: cover;
+}
+
+a {
+  text-decoration: none;
+  color: var(--color-neutral-white);
 }
 
 .heading-h1 {
@@ -76,12 +81,139 @@ header {
   align-items: center;
 }
 
-.header-container .logo {
+.logo {
   display: flex;
   gap: 8px;
   align-items: center;
 }
 
+.logo-container {
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+}
+
 .logo span {
   color: var(--color-neutral-white);
+}
+
+nav,
+.header-cta {
+  display: none;
+}
+
+footer {
+  background-color: var(--color-primary);
+  padding: 48px 16px 32px;
+}
+
+footer a {
+  display: block;
+}
+
+footer .footer-container {
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+  color: var(--color-neutral-white);
+}
+
+footer .column-container {
+  display: grid;
+  gap: 28px;
+}
+
+footer .column-container .container {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+footer .column-container > .container p {
+  font-size: 16px;
+}
+
+footer .container > .socials {
+  display: flex;
+  gap: 12px;
+}
+
+footer .container h5,
+footer .contact-info h5 {
+  font-size: 18px;
+  font-weight: var(--font-weight-semibold);
+  line-height: 24px;
+}
+
+footer .socials a {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--color-neutral-white);
+  color: var(--color-primary);
+  border-radius: 8px;
+}
+
+footer .socials .icon {
+  width: 20px;
+  height: 20px;
+}
+
+/* DESKTOP STYLE */
+@media screen and (min-width: 1024px) {
+  .header-container {
+    max-width: 1140px;
+    margin-inline: auto;
+  }
+
+  .menu-icon {
+    display: none;
+  }
+
+  nav,
+  .header-cta {
+    display: block;
+  }
+
+  nav {
+    display: flex;
+    gap: 28px;
+  }
+
+  .header-cta {
+    display: flex;
+    gap: 8px;
+    padding: 12px 24px;
+    background-color: var(--color-active);
+    color: var(--color-primary);
+    border-radius: 50px;
+  }
+
+  footer {
+    padding: 112px 150px 48px;
+  }
+
+  .column-container {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 48px;
+  }
+
+  .line {
+    height: 1px;
+    width: 100%;
+    background-color: #989898;
+  }
+
+  .footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row-reverse;
+  }
+
+  .footer-bottom .link-wrap {
+    display: flex;
+    gap: 24px;
+  }
 }
