@@ -149,13 +149,21 @@
             <div class="leave-comment">
               <h2>Leave a Comment</h2>
               <form action="#">
-                <label for="name">Name</label> <br />
-                <input type="text" id="name" placeholder="Your name" />
-                <br />
-                <label for="mail">Email</label> <br />
-                <input type="email" id="mail" placeholder="your@email.com" />
-                <br />
-                <label for="comment">Comment</label> <br />
+                <div class="form-label">
+                  <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" placeholder="Your name" />
+                  </div>
+                  <div class="form-group">
+                    <label for="mail">Email</label>
+                    <input
+                      type="email"
+                      id="mail"
+                      placeholder="your@email.com"
+                    />
+                  </div>
+                </div>
+                <label for="comment">Comment</label>
                 <textarea
                   name="comment"
                   id="comment"
@@ -168,66 +176,161 @@
             </div>
           </div>
         </div>
-        <div class="recent-category">
-          <div class="recent-post">
-            <h1>Recent Posts</h1>
-            <div class="recent-post-text">
-              <div class="recent-text">
-                <h2>The Ultimate Guide to Spring Cleaning</h2>
-                <p>April 10, 2026</p>
+        <div class="recent-together">
+          <div class="recent-category">
+            <div class="recent-post">
+              <h1>Recent Posts</h1>
+              <div class="recent-post-text">
+                <div class="recent-text">
+                  <h2>The Ultimate Guide to Spring Cleaning</h2>
+                  <p>April 10, 2026</p>
+                </div>
+                <div class="recent-text">
+                  <h2>Eco-Friendly Cleaning Products You Need</h2>
+                  <p>April 5, 2026</p>
+                </div>
+                <div class="recent-text">
+                  <h2>5 Mistakes to Avoid When Cleaning</h2>
+                  <p>March 28, 2026</p>
+                </div>
+                <div class="recent-text">
+                  <h2>How to Deep Clean Your Kitchen</h2>
+                  <p>March 20, 2026</p>
+                </div>
               </div>
-              <div class="recent-text">
-                <h2>Eco-Friendly Cleaning Products You Need</h2>
-                <p>April 5, 2026</p>
-              </div>
-              <div class="recent-text">
-                <h2>5 Mistakes to Avoid When Cleaning</h2>
-                <p>March 28, 2026</p>
-              </div>
-              <div class="recent-text">
-                <h2>How to Deep Clean Your Kitchen</h2>
-                <p>March 20, 2026</p>
+            </div>
+            <div class="category-container">
+              <h2>Categories</h2>
+              <div class="categories-body-text">
+                <div class="categories-text">
+                  <p>Cleaning Tips</p>
+                  <span>(24)</span>
+                </div>
+                <div class="categories-text">
+                  <p>Eco Cleaning</p>
+                  <span>(18)</span>
+                </div>
+                <div class="categories-text">
+                  <p>Home Care</p>
+                  <span>(15)</span>
+                </div>
+                <div class="categories-text">
+                  <p>Organization</p>
+                  <span>(12)</span>
+                </div>
               </div>
             </div>
           </div>
-          <div class="category-container">
-            <h2>Categories</h2>
-            <div class="categories-body-text">
-              <div class="categories-text">
-                <p>Cleaning Tips</p>
-                <span>(24)</span>
+          <div class="search-bar">
+            <div class="search-area">
+              <div class="search-articles">
+                <img src="/public/icons/blog/search.png" alt="search" />
+                <p>Search articles...</p>
               </div>
-              <div class="categories-text">
-                <p>Eco Cleaning</p>
-                <span>(18)</span>
-              </div>
-              <div class="categories-text">
-                <p>Home Care</p>
-                <span>(15)</span>
-              </div>
-              <div class="categories-text">
-                <p>Organization</p>
-                <span>(12)</span>
-              </div>
+            </div>
+            <div class="book-cleaning-service">
+              <h5>Book a Cleaning Service</h5>
+              <p>
+                Let our experts handle the cleaning while you enjoy more free
+                time.
+              </p>
+
+              <button>Get Started</button>
+              <p class="down">Eco-friendly • Trusted professionals</p>
             </div>
           </div>
         </div>
-        <div class="search-bar">
-          <div class="search-area">
-            <div class="search-articles">
-              <img src="/public/icons/blog/search.png" alt="search" />
-              <p>Search articles...</p>
+      </section>
+      <section id="arctile-related">
+        <h1>Related Articles</h1>
+        <div class="blog-container">
+          <div class="blog-post-card one">
+            <div class="blog-post-image">
+              <img src="/public/images/blog/Rectangle 1 (1).png" alt="" />
+            </div>
+            <div class="blog-post-body">
+              <div class="blog-post-up">
+                <div class="post-up left">
+                  <div class="post-up-image">
+                    <img src="/public/icons/blog/bx-calendar.svg.png" alt="" />
+                  </div>
+                  <p>March 15, 2022</p>
+                </div>
+                <div class="post-up right">
+                  <div class="post-up-image">
+                    <img src="/public/icons/blog/bx-stopwatch.svg.png" />
+                  </div>
+                  <p>3 Min Read</p>
+                </div>
+              </div>
+              <h5>How Professional Cleaning Saves You Time & Stress</h5>
             </div>
           </div>
-          <div class="book-cleaning-service">
-            <h5>Book a Cleaning Service</h5>
-            <p>
-              Let our experts handle the cleaning while you enjoy more free
-              time.
-            </p>
-
-            <button>Get Started</button>
-            <p class="down">Eco-friendly • Trusted professionals</p>
+          <div class="blog-post-card one">
+            <div class="blog-post-image">
+              <img src="/public/images/blog/Rectangle 1 (2).png" alt="" />
+            </div>
+            <div class="blog-post-body">
+              <div class="blog-post-up">
+                <div class="post-up left">
+                  <div class="post-up-image">
+                    <img src="/public/icons/blog/bx-calendar.svg.png" alt="" />
+                  </div>
+                  <p>March 15, 2022</p>
+                </div>
+                <div class="post-up right">
+                  <div class="post-up-image">
+                    <img src="/public/icons/blog/bx-stopwatch.svg.png" />
+                  </div>
+                  <p>3 Min Read</p>
+                </div>
+              </div>
+              <h5>Daily Cleaning Habits for a Healthier Home</h5>
+            </div>
+          </div>
+          <div class="blog-post-card one">
+            <div class="blog-post-image">
+              <img src="/public/images/blog/Rectangle 1 (3).png" alt="" />
+            </div>
+            <div class="blog-post-body">
+              <div class="blog-post-up">
+                <div class="post-up left">
+                  <div class="post-up-image">
+                    <img src="/public/icons/blog/bx-calendar.svg.png" alt="" />
+                  </div>
+                  <p>March 15, 2022</p>
+                </div>
+                <div class="post-up right">
+                  <div class="post-up-image">
+                    <img src="/public/icons/blog/bx-stopwatch.svg.png" />
+                  </div>
+                  <p>3 Min Read</p>
+                </div>
+              </div>
+              <h5>Why It’s Important to Clean Your Electronic Devices</h5>
+            </div>
+          </div>
+          <div class="blog-post-card one">
+            <div class="blog-post-image">
+              <img src="/public/images/blog/Rectangle 1 (4).png" alt="" />
+            </div>
+            <div class="blog-post-body">
+              <div class="blog-post-up">
+                <div class="post-up left">
+                  <div class="post-up-image">
+                    <img src="/public/icons/blog/bx-calendar.svg.png" alt="" />
+                  </div>
+                  <p>March 15, 2022</p>
+                </div>
+                <div class="post-up right">
+                  <div class="post-up-image">
+                    <img src="/public/icons/blog/bx-stopwatch.svg.png" />
+                  </div>
+                  <p>3 Min Read</p>
+                </div>
+              </div>
+              <h5>Eco-Friendly Cleaning Tips for a Greener Home</h5>
+            </div>
           </div>
         </div>
       </section>
